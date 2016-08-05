@@ -8,7 +8,7 @@ Each server can be shut down or started at any time. There is enough only one ru
 Clients are connected and automatically reconnected to the least loaded available server.
 
 # Usage:
-At first you need to prepare servers list. All servers and all clients should have this зre-established list before start. Just write it into the "server_list.txt" file. There is "server_list.txt" example file in the repository.
+At first you need to prepare servers list. All servers and all clients should have this pre-established list before start. Just write it into the "server_list.txt" file. There is "server_list.txt" example file in the repository.
 
 ###Server:
 * To run single instance - run "server.py" script. You may provide one integer console parameter (number of address from "server_list.txt" file - starting from zero. For example: "server.py 42"). Otherwise it will be prompted by script (offcourse list of addresses with their numbers will be prited to cosole).
