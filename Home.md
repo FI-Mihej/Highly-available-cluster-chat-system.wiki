@@ -11,12 +11,12 @@ Clients are connected and automatically reconnected to the least loaded availabl
 At first you need to prepare servers list. All servers and all clients should have this pre-established list before start. Just write it into the "server_list.txt" file. There is "server_list.txt" example file in the repository.
 
 ###Server:
-* To run single instance - run "server.py" script. You may provide one integer console parameter (number of address from "server_list.txt" file - starting from zero. For example: "server.py 42"). Otherwise it will be prompted by script (offcourse list of addresses with their numbers will be prited to cosole).
+* To run single instance - run "server.py" script. You may provide one integer console parameter (number of address from "server_list.txt" file - starting from zero. For example: "server.py 42"). Otherwise it will be prompted by script (of course list of addresses with their numbers will be printed to console).
 * You may use local_server_pool_launcher.py script to automatically launch bunch of servers with all possible addresses from "server_list.txt" file
 
 ###Client:
 * To run single instance - run "client.py" script.
-* You may use local_client_pool_launcher.py script to automatically launch as many client instancess as will be provided by one single integer console parameter. For example: "local_client_pool_launcher.py 321".
+* You may use local_client_pool_launcher.py script to automatically launch as many client instances as will be provided by one single integer console parameter. For example: "local_client_pool_launcher.py 321".
 
 # Requirements (for both server and client):
 **Linux** (with at least 2.5.44 kernel, and glibs of at least 2.3.2 version: chat system is using **epoll** for an async IO); **CPython 3.5+**
